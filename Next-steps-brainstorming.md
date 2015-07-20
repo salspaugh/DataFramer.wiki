@@ -13,5 +13,6 @@
 
 #### Other
 * TODO: look at fundamentals laid out by Stephen Few overviews page
-* TODO: look at TOCHI
+* TODO: look at TOCHI -- figure out which of these are attainable from DataFramer
 * next step seems to be obviously look at two variables, and exactly what form this is is dictated by the variable types (see: statwing), maybe add some filtering
+* TODO: List and triage smaller bugs identified
