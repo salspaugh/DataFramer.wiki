@@ -1,1 +1,3 @@
-memo 28: "It's hard to say whether the effects I see in the data (only 8 diverted flights) are representative of that time of year or some airport -- for example Atlanta seemed over-represented compared to O'Hare."
+memo 28 [dataframer]: "It's hard to say whether the effects I see in the data (only 8 diverted flights) are representative of that time of year or some airport -- for example Atlanta seemed over-represented compared to O'Hare."
+
+memo 41 [tableau]: "My next step for this examination would have been to compare those delays relative to the total number of flights coming in and out of the airport...Overall there seemed to be a high correlation between airports experience both arrival and departure delays. But again, my next step would be to compare that as a ratio to the total number of flights coming in and out of the cities."
