@@ -1,0 +1,1 @@
+memo 28: "It's hard to say whether the effects I see in the data (only 8 diverted flights) are representative of that time of year or some airport -- for example Atlanta seemed over-represented compared to O'Hare."
