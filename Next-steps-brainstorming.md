@@ -10,4 +10,5 @@ Annotations
 * is there a way to make it more smooth and less work to annotate things? perhaps having flags so users can just click
 * TODO: come up with a list of properties that people would want to toggle
 
+Other
 * TODO: look at fundamentals laid out by Stephen Few overviews page
